@@ -1,0 +1,24 @@
+# Data — never commit raw Kaggle inputs
+data/
+*.csv
+*.zip
+*.parquet
+
+# Generated artifacts
+artifacts/
+catboost_info/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private files
+base_notebooks/gabriel_cv.pdf
+
+# Claude Code internal
+AGENTS.md
+CLAUDE.md
+.claude/
+
+# Local envs
+.env
+*.log
